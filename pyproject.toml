@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sitecal"
+version = "1.0.0"
+license = {text = "BSD-3-Clause"}
+description = "Site-conditioned calibration of paired AUROC non-inferiority tests and multiplicity-adjusted release of model updates: simulation and analysis code of a research article"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{ name = "Geng Sun" }, { name = "Kim Beuschau Mouridsen" }]
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.17.1",
+    "pandas==3.0.2",
+    "scikit-learn==1.8.0",
+    "matplotlib==3.10.8",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article given under preferred-citation. Publication details will be added when they exist."
+title: "Site-selective statistical release of model updates: simulation and analysis code"
+type: software
+repository-code: "https://github.com/au-cfin-geng/site-selective-federated-release"
+version: 1.0.0
+license: BSD-3-Clause
+date-released: 2026-12-21
+authors:
+  - given-names: Geng
+    family-names: Sun
+    affiliation: "Center of Functionally Integrative Neuroscience (CFIN), Department of Clinical Medicine, Aarhus University, Aarhus, Denmark"
+  - given-names: Kim Beuschau
+    family-names: Mouridsen
+    affiliation: "Center of Functionally Integrative Neuroscience (CFIN), Department of Clinical Medicine, Aarhus University, Aarhus, Denmark"
+keywords:
+  - model updating
+  - non-inferiority
+  - AUROC
+  - multiple testing
+  - small samples
+  - federated learning
+preferred-citation:
+  type: article
+  title: "Site-selective statistical release of federated clinical AI model updates under heterogeneous local evidence"
+  authors:
+    - given-names: Geng
+      family-names: Sun
+    - given-names: Kim Beuschau
+      family-names: Mouridsen
+  journal: "Journal of Biomedical Informatics"
+  status: submitted

@@ -1,0 +1,12 @@
+# generated results, and inputs that are not distributed with this code
+results/
+data/heart_disease/raw_uci/
+data/picai_aggregates/*
+!data/picai_aggregates/README.md
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv*/
+.DS_Store
+.pytest_cache/
